@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment & Secrets
+.env
+frontend/.env
+backend/.env
+*.local
+
+# Database
+*.db
+*.sqlite3
+
+# Build outputs
+dist/
+frontend/dist/
+build/
+*.tsbuildinfo
+
+# Uploads
+backend/app/static/uploads/*
+!backend/app/static/uploads/.gitkeep
+
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
